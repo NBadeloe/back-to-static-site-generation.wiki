@@ -1,8 +1,9 @@
 # Voor
-![image](https://github.com/NBadeloe/back-to-static-site-generation/assets/48018083/143e1eb7-1982-4e81-b8ce-fd1a39108daa)
+![image](https://github.com/NBadeloe/back-to-static-site-generation/assets/48018083/cbb3a577-7034-4860-bb9c-e53fdae84ff2)
 
  # Na
-![image](https://github.com/NBadeloe/back-to-static-site-generation/assets/48018083/d31ae9cf-f879-4ee4-9350-9208621097e5)
+![image](https://github.com/NBadeloe/back-to-static-site-generation/assets/48018083/88ad4c5e-2ecc-4686-89a0-d85dde766920)
+
 
 ### Bronnen
 [svelte static adapter](https://kit.svelte.dev/docs/adapter-static)
