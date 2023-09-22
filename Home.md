@@ -7,3 +7,5 @@
 
 ### Bronnen
 [svelte static adapter](https://kit.svelte.dev/docs/adapter-static)
+
+[uitleg svelte static adapter](https://khromov.se/the-missing-guide-to-understanding-adapter-static-in-sveltekit/)
